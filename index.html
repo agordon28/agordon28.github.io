@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drew Gordon — AI-native decision systems for operators</title>
+<meta name="description" content="I build AI-native decision systems that help operators turn messy data and uncertainty into better business decisions.">
+<style>
+  :root{
+    --ink:#111;
+    --muted:#666;
+    --line:#e5e3dd;
+    --bg:#fafaf8;
+    --accent:#c2410c;
+    --max:720px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px;}
+  a{color:var(--ink);}
+  a:hover{color:var(--accent);}
+
+  header{padding:90px 0 40px;}
+  .eyebrow{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 18px;}
+  h1{font-size:34px;line-height:1.25;margin:0 0 20px;font-weight:700;letter-spacing:-0.01em;}
+  h1 .hl{color:var(--accent);}
+  .lede{font-size:19px;color:#333;margin:0 0 28px;max-width:600px;}
+  .cta{display:inline-block;border:1.5px solid var(--ink);padding:11px 20px;border-radius:8px;
+       text-decoration:none;font-weight:600;font-size:15px;}
+  .cta:hover{background:var(--ink);color:#fff;}
+
+  section{padding:46px 0;border-top:1px solid var(--line);}
+  h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);
+     margin:0 0 22px;font-weight:600;}
+  h3{font-size:20px;margin:0 0 8px;font-weight:700;}
+  p{margin:0 0 16px;}
+
+  .builds{list-style:none;padding:0;margin:0;display:grid;gap:10px;}
+  .builds li{padding-left:22px;position:relative;color:#333;}
+  .builds li::before{content:"";position:absolute;left:0;top:11px;width:7px;height:7px;
+       background:var(--accent);border-radius:50%;}
+
+  .card{border:1px solid var(--line);border-radius:12px;padding:24px;background:#fff;}
+  .card .tag{display:inline-block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;
+       color:var(--accent);font-weight:600;margin:0 0 10px;}
+  .card p{color:#444;}
+  .card .stat{font-weight:600;color:var(--ink);}
+  .card-links{margin-top:14px;font-size:15px;}
+  .card-links a{font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--accent);padding-bottom:1px;}
+
+  .about p{color:#333;max-width:620px;}
+
+  footer{padding:46px 0 80px;border-top:1px solid var(--line);color:var(--muted);font-size:15px;}
+  footer a{font-weight:600;text-decoration:none;border-bottom:1px solid var(--line);}
+  .note{font-size:13px;color:#999;margin-top:30px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">Drew Gordon</p>
+    <h1>I build <span class="hl">AI-native decision systems</span> for operators dealing with messy data and uncertainty.</h1>
+    <p class="lede">Most businesses don't lack data — they lack a way to turn it into a decision. I build the forecasting tools, dashboards, and workflows that bridge that gap.</p>
+    <a class="cta" href="#contact">Have a messy data or decision problem? →</a>
+  </header>
+
+  <section>
+    <h2>What I build</h2>
+    <ul class="builds">
+      <li>Cash-flow and forecasting tools that show pressure before it hits</li>
+      <li>Operator dashboards that connect sales, costs, and margins to a decision</li>
+      <li>AI workflows that turn manual, messy processes into repeatable systems</li>
+      <li>Decision models for inventory, pricing, ad spend, and financing</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Featured work</h2>
+    <div class="card">
+      <span class="tag">Forecasting · Python · Streamlit</span>
+      <h3>Cash-Flow Forecast</h3>
+      <p>A forecasting tool that helps a small business see future cash pressure before it becomes a problem. It turns raw bank transactions into a 13-week projection and a single answer: <span class="stat">how many weeks until you run out of cash?</span></p>
+      <p>In the demo business, the balance looks stable today — but a 20% drop in sales puts it <span class="stat">~6 weeks from zero</span>. Built on fully synthetic data.</p>
+      <div class="card-links">
+        <a href="https://github.com/agordon28/cash-flow-forecast" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>About</h2>
+    <p>After years working in markets — where every decision is made under uncertainty with incomplete information — I keep seeing the same pattern in small businesses: people making high-stakes calls on cash, inventory, and pricing without the systems to support them. That's where I focus now: building practical tools that make hard operating decisions clearer.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Have messy business data or an operational decision problem? Let's talk.</p>
+    <p><a href="mailto:agordon28@gmail.com">agordon28@gmail.com</a></p>
+  </section>
+
+  <footer>
+    © <span id="yr"></span> Drew Gordon
+    <p class="note">Optional: add a LinkedIn link here once you start posting.</p>
+  </footer>
+
+</div>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
